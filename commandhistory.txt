@@ -1,0 +1,71 @@
+apt update
+  345  python3 --version
+  346  pip --version
+  347  apt install python3-pip -y
+  348  systemctl restart getty@tty1.service
+  349  systemctl restart networkd-dispatcher.service
+  350  systemctl restart serial-getty@ttyS0.service
+  351  systemctl restart unattended-upgrades.service
+  352  apt-get autoclean
+  353  apt-get clean
+  354  apt-get purge
+  355  apt list
+  356  docker image ls
+  357  pip --versio
+  358  ls -la
+  359  git clone https://github.com/mailrajeshsre/python-project-2026.git
+  360  ls -la
+  361  rm -rf python-project-2026/
+  362  ls -la
+  363  git clone https://github.com/anupamclass1234/python-project-2026.git
+  364  ls -la
+  365  cd python-project-2026/
+  366  ls -la
+  367  git init
+  368  git status
+  369  git branch
+  370  git log
+  371  ls -la
+  372  cd src/
+  373  ls -la
+  374  cat Dockerfile
+  375  vi Dockerfile1
+  376  cat Dockerfile1
+  377  mv Dockerfile Dockerfile_old
+  378  mv Dockerfile1 Dockerfile
+  379  cat Dockerfile_old
+  380  cat Dockerfile
+  381  ls -la
+  382  git remote -v
+  383  docker image build -t pythonapp:v1 .
+  384  docker image ls
+  385  docker contain run -d --name pythonapp1 -p 5000:5000 532c6ad3fe6d
+  386  docker container run -d -name pythonapp1 -p 5000:5000 532c6ad3fe6d
+  387  docker image ls
+  388  docker container run --help
+  389  docker container run -d --name pythonapp1 -p 5000:5000 pythonapp:v1
+  390  docker container ps -a
+  391  cd
+  392  cd python-project-2026/
+  393  ls -la
+  394  git status
+  395  git add .
+  396  git status
+  397  git commit -m " Modifyed Dockerfile added by Developer "
+  398  git status
+  399  git push -u origin main
+  400  docker images ls
+  401  docker images
+  402  docker image tag pythonapp:v1 anupm85/webimage:Python-app_V1
+  403  docker image tag pythonapp:v1 anupam85/webimage:Python-app_V1
+  404  docker image rm -f anupm85/webimage:Python-app_V1
+  405  docker images
+  406  docker image push anupam85/webimage:Python-app_V1
+  407  ls -la
+  408  git log
+  409  docker container ps -a
+  410  docker container stop pythonapp1
+  411  docker container ps -a
+  412  docker container rm 4824a9c94ba2
+  413  docker container ps -a
+
